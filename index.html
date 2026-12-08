@@ -1,14 +1,149 @@
 <!doctype html>
-<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Glow Tech</title><style>body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:780px;margin:30px auto;padding:0 16px;line-height:1.6;color:#222;background:#fafafa}
-h1{color:#5a2d82;line-height:1.25}h2{margin-top:28px;color:#3b1d57}a{color:#6b35a0}code{background:#eee;padding:2px 5px;border-radius:4px}
-.lang{float:right;font-size:14px}.muted{color:#666;font-size:14px}hr{margin:40px 0;border:0;border-top:1px solid #ddd}footer{margin:40px 0 20px;color:#777;font-size:13px}</style></head><body>
-<h1>Glow Tech</h1>
-<p>Bağımsız mobil oyun geliştiricisi. / Independent mobile game developer.</p>
-<h2>Zindan Ustası: Derinlik</h2>
-<p>Zindanları kat kat temizlediğin, kahramanını güçlendirdiğin, lig ve loncalarla yarıştığın bir rol yapma oyunu.<br>
-<span class="muted">A dungeon-crawling idle RPG: clear floors, grow your hero, compete in leagues and guilds.</span></p>
-<ul><li><a href="privacy.html">Gizlilik Politikası / Privacy Policy</a></li><li><a href="delete-account.html">Hesap ve Veri Silme / Account &amp; Data Deletion</a></li></ul>
-<p>İletişim / Contact: <a href="mailto:glowtech1616@gmail.com">glowtech1616@gmail.com</a></p>
-<footer>© 2026 Glow Tech · <a href="./">Ana sayfa / Home</a> · <a href="privacy.html">Gizlilik / Privacy</a> · <a href="delete-account.html">Hesap silme / Account deletion</a></footer>
-</body></html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zindan Ustası: Derinlik · Glow Tech</title>
+<meta name="description" content="Zindan Ustası: Derinlik: dokun, savaş, güçlen! Glow Tech'in pixel-art zindan RPG oyunu. Haftalık lig, Günün Zindanı ve loncalar.">
+<meta name="theme-color" content="#120a1e">
+<meta property="og:title" content="Zindan Ustası: Derinlik · Glow Tech">
+<meta property="og:description" content="Dokun, savaş, güçlen! Pixel-art zindan RPG oyunu.">
+<meta property="og:image" content="https://kleackle.github.io/assets/img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&family=Pixelify+Sans:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+<script src="assets/site.js" defer></script>
+</head>
+<body data-title-tr="Zindan Ustası: Derinlik · Glow Tech" data-title-en="Zindan Ustası: Derinlik · Glow Tech">
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><span class="dot"></span>Glow Tech</a>
+    <nav>
+      <a class="hide-sm" href="#ozellikler"><span class="tr">Özellikler</span><span class="en">Features</span></a>
+      <a class="hide-sm" href="#goruntuler"><span class="tr">Görüntüler</span><span class="en">Screenshots</span></a>
+      <a href="privacy.html"><span class="tr">Gizlilik</span><span class="en">Privacy</span></a>
+      <button class="lang" type="button" aria-label="Dil / Language">EN</button>
+    </nav>
+  </div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="stars"></div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">⚔ <span class="tr">Pixel-art zindan RPG</span><span class="en">Pixel-art dungeon RPG</span></span>
+      <h1>Zindan Ustası<small>DERİNLİK</small></h1>
+      <p class="lead">
+        <span class="tr">Dokun, savaş, güçlen! Zindanların derinliğine in, patronları devir, efsanevi ganimetleri topla. Sen yokken bile kahramanın savaşmaya devam eder.</span>
+        <span class="en">Tap, fight, grow stronger! Dive into deep dungeons, defeat bosses and collect legendary loot. Your hero keeps fighting even while you're away.</span>
+      </p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#goruntuler">▶ <span class="tr">Oyunu keşfet</span><span class="en">Explore the game</span></a>
+        <a class="btn btn-ghost" href="#ozellikler"><span class="tr">Neler var?</span><span class="en">What's inside?</span></a>
+      </div>
+      <p class="soon"><span class="tr">Google Play'de çok yakında · Android · Ücretsiz</span><span class="en">Coming soon to Google Play · Android · Free</span></p>
+    </div>
+    <div class="stage" aria-hidden="true">
+      <div class="glow"></div>
+      <img class="mob px" src="assets/img/sprites/bat.png" alt="" style="left:6%;top:8%">
+      <img class="mob px" src="assets/img/sprites/dragon.png" alt="" style="right:4%;top:4%;width:96px">
+      <img class="mob px" src="assets/img/sprites/ghost.png" alt="" style="right:2%;top:52%">
+      <img class="mob px" src="assets/img/sprites/slime.png" alt="" style="left:2%;bottom:16%">
+      <img class="mob px" src="assets/img/sprites/goblin.png" alt="" style="left:58%;bottom:6%">
+      <img class="heroimg px" src="assets/img/sprites/hero.png" alt="">
+      <div class="floor"></div>
+    </div>
+  </div>
+</section>
+
+<div class="band">
+  <div class="wrap">
+    <div><b>%100</b><span class="tr">ücretsiz</span><span class="en">free to play</span></div>
+    <div><b>3</b><span class="tr">kahraman sınıfı</span><span class="en">hero classes</span></div>
+    <div><b>4</b><span class="tr">lig: Bronz → Elmas</span><span class="en">leagues: Bronze → Diamond</span></div>
+    <div><b>7/24</b><span class="tr">sen yokken de kazan</span><span class="en">earn while away</span></div>
+  </div>
+</div>
+
+<section id="ozellikler">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2><span class="tr">Her gün <em>yeni bir macera</em></span><span class="en">A <em>new adventure</em> every day</span></h2>
+      <p><span class="tr">Tek elle oynanır, kısa molalarda bile ilerlersin. İstersen loncanla birlikte zirveye oynarsın.</span><span class="en">Play with one hand and make progress even in short breaks, or team up with your guild and race to the top.</span></p>
+    </div>
+    <div class="grid">
+      <div class="card"><div class="ic"><img class="px" src="assets/img/sprites/goblin.png" alt=""></div>
+        <h3><span class="tr">Dokun ve savaş</span><span class="en">Tap to fight</span></h3>
+        <p><span class="tr">Her dokunuş bir vuruş. Canavarları yen, bölümleri geç, Unutulmuş Orman'dan Ejderha Yuvası'na in.</span><span class="en">Every tap is a strike. Beat monsters, clear stages, descend from the Forgotten Forest to the Dragon's Lair.</span></p></div>
+      <div class="card"><div class="ic"><img class="px" src="assets/img/sprites/hero.png" alt="" style="width:32px"></div>
+        <h3><span class="tr">Kahramanını geliştir</span><span class="en">Build your hero</span></h3>
+        <p><span class="tr">Savaşçı, Büyücü ya da Okçu ol. Yetenek ağacı, rünler, set ekipmanları ve demirci seni bekliyor.</span><span class="en">Be a Warrior, Mage or Archer. Talent trees, runes, set gear and the blacksmith await.</span></p></div>
+      <div class="card"><div class="ic"><img class="px" src="assets/img/sprites/dragon.png" alt=""></div>
+        <h3><span class="tr">Patronları devir</span><span class="en">Defeat bosses</span></h3>
+        <p><span class="tr">Her zindanın sonunda güçlü bir patron var. Hafta sonu bütün sunucu Dünya Patronu'na karşı birleşir.</span><span class="en">A mighty boss waits at the end of every dungeon. On weekends the whole server unites against the World Boss.</span></p></div>
+      <div class="card"><div class="ic"><img class="px" src="assets/img/sprites/skeleton.png" alt=""></div>
+        <h3><span class="tr">Haftalık Lig</span><span class="en">Weekly League</span></h3>
+        <p><span class="tr">Bronz'dan Elmas'a yüksel. İlk 5 terfi eder, her hafta elmas ve sandık ödülü kazanırsın.</span><span class="en">Climb from Bronze to Diamond. The top 5 get promoted, and you earn gems and chests every week.</span></p></div>
+      <div class="card"><div class="ic"><img class="px" src="assets/img/sprites/ghost.png" alt=""></div>
+        <h3><span class="tr">Günün Zindanı</span><span class="en">Dungeon of the Day</span></h3>
+        <p><span class="tr">Her gün yeni bir kural, 2 deneme hakkı. Herkesle aynı sıralamada yarış.</span><span class="en">A new rule every day and 2 tries. Compete with everyone on one shared leaderboard.</span></p></div>
+      <div class="card"><div class="ic"><img class="px" src="assets/img/sprites/wolf.png" alt=""></div>
+        <h3><span class="tr">Lonca ve yoldaşlar</span><span class="en">Guilds &amp; companions</span></h3>
+        <p><span class="tr">Loncana bağış yap, seviye atlatın ve altın ve XP bonusu kazanın. Yumurtalardan yoldaşlar çıkar.</span><span class="en">Donate to your guild, level it up together and earn gold and XP bonuses. Hatch companions from eggs.</span></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="goruntuler" style="padding-top:20px">
+  <div class="wrap">
+    <div class="sec-title">
+      <h2><span class="tr">Oyundan <em>kareler</em></span><span class="en">In-game <em>screenshots</em></span></h2>
+      <p><span class="tr">Kaydırarak göz at.</span><span class="en">Swipe to browse.</span></p>
+    </div>
+  </div>
+  <div class="shots-wrap">
+    <div class="shots">
+      <div class="shot"><img src="assets/img/shots/01.jpg" alt="Dokun ve savaş" loading="lazy" width="540" height="960"></div>
+      <div class="shot"><img src="assets/img/shots/02.jpg" alt="Güçlü patronları devir" loading="lazy" width="540" height="960"></div>
+      <div class="shot"><img src="assets/img/shots/03.jpg" alt="Her gün yeni bir zindan" loading="lazy" width="540" height="960"></div>
+      <div class="shot"><img src="assets/img/shots/04.jpg" alt="Haftalık ligde zirveye çık" loading="lazy" width="540" height="960"></div>
+      <div class="shot"><img src="assets/img/shots/05.jpg" alt="7 günde efsanevi ödül" loading="lazy" width="540" height="960"></div>
+      <div class="shot"><img src="assets/img/shots/06.jpg" alt="Efsanevi ganimetler topla" loading="lazy" width="540" height="960"></div>
+      <div class="shot"><img src="assets/img/shots/07.jpg" alt="Sınıfını ve yeteneklerini seç" loading="lazy" width="540" height="960"></div>
+      <div class="shot"><img src="assets/img/shots/08.jpg" alt="Yoldaşlarını büyüt" loading="lazy" width="540" height="960"></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px">
+  <div class="wrap">
+    <div class="studio">
+      <div class="logo">GT</div>
+      <div>
+        <h3>Glow Tech</h3>
+        <p><span class="tr">Bağımsız mobil oyun stüdyosu. Küçük ekip, büyük maceralar. Görüş ve önerilerin için bize yaz: </span><span class="en">Independent mobile game studio. Small team, big adventures. Send us your feedback: </span><a href="mailto:glowtech1616@gmail.com">glowtech1616@gmail.com</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="year">2026</span> Glow Tech</span>
+    <div class="links">
+      <a href="privacy.html"><span class="tr">Gizlilik Politikası</span><span class="en">Privacy Policy</span></a>
+      <a href="delete-account.html"><span class="tr">Hesap Silme</span><span class="en">Account Deletion</span></a>
+      <a href="mailto:glowtech1616@gmail.com"><span class="tr">İletişim</span><span class="en">Contact</span></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
