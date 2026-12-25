@@ -65,7 +65,7 @@ h1 small{display:block;color:#fff;font-size:.62em;letter-spacing:4px;text-shadow
 .floor{position:absolute;left:8%;right:8%;bottom:30px;height:16px;border-radius:50%;background:radial-gradient(ellipse,rgba(0,0,0,.55),transparent 70%)}
 
 /* sections */
-section{padding:70px 0}
+section{padding:70px 0;scroll-margin-top:64px}
 .sec-title{text-align:center;margin-bottom:38px}
 .sec-title h2{font:700 clamp(30px,4.4vw,44px)/1.1 var(--pixel);margin:0 0 10px;color:#fff}
 .sec-title h2 em{color:var(--gold);font-style:normal}
@@ -86,6 +86,13 @@ section{padding:70px 0}
 .shot:hover{transform:scale(1.03);border-color:var(--gold)}
 .shot img{display:block;width:100%;height:auto}
 .shots-wrap{position:relative;max-width:1400px;margin:0 auto}
+
+/* trailer + download */
+.video{position:relative;display:block;max-width:860px;margin:0 auto;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;border:3px solid #3a2a55;background:#000;box-shadow:0 16px 40px rgba(0,0,0,.45)}
+.video img{display:block;width:100%;height:100%;object-fit:cover}
+.video .play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;display:grid;place-items:center;padding-left:6px;background:linear-gradient(180deg,var(--gold),var(--gold2));color:#2a1500;font-size:34px;line-height:1;box-shadow:0 6px 0 #8a4b00,0 12px 28px rgba(0,0,0,.5)}
+.video:hover{border-color:var(--gold)}
+.get{padding:10px 0 40px;text-align:center}
 
 /* stats band */
 .band{background:linear-gradient(90deg,rgba(255,210,63,.08),rgba(180,140,255,.1));border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0}
